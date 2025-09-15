@@ -1,0 +1,1 @@
+export const BACKEND_URL = 'http://13.49.133.1:8000';
